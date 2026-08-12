@@ -28,7 +28,7 @@ export function ProjectsGallery() {
   return <section className="projects-gallery" id="projects" data-reveal>
     <div className="container"><header className="gallery-heading"><p>SELECTED PROJECTS</p><h2>项目作品</h2><span>按类别与品牌归档</span></header>
       {(expanded ? groups : groups.slice(0, 1)).map((group) => { const entries = group.items.flatMap(([brand, files]) => files.map((file) => ({ brand, file }))); const visibleEntries = expanded ? entries : entries.slice(0, 4); return <section className={`gallery-category ${expanded ? '' : 'is-collapsed'}`} key={group.id}><header><span>{group.id}</span><h3>{group.title}</h3><em>{entries.length} ITEMS</em></header><div className="gallery-grid">
-        {visibleEntries.map(({ brand, file }, index) => <figure className={`gallery-card card-${index % 7}`} key={`${brand}-${file}`}><img src={path(group.title, group.folder, brand, file)} alt={`${brand} 项目作品`} loading="eager" /><figcaption><span>{group.id} / {String(index + 1).padStart(2, '0')}</span><b>{brand}</b></figcaption></figure>)}
+        {visibleEntries.map(({ brand, file }, index) => <figure className={`gallery-card card-${index % 7}`} key={`${brand}-${file}`}><img src={path(group.title, group.folder, brand, file)} alt={`${brand} 项目作品`} loading="lazy" decoding="async" /><figcaption><span>{group.id} / {String(index + 1).padStart(2, '0')}</span><b>{brand}</b></figcaption></figure>)}
       </div></section>})}
       <button className="gallery-toggle" type="button" onClick={() => setExpanded((value) => !value)}>{expanded ? '收起作品' : '展示全部作品'} <span>{expanded ? '↑' : '↓'}</span></button>
     </div>
