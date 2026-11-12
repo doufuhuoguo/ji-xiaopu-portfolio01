@@ -12,7 +12,7 @@
 }
 
 .profile-content h3 {
-  font-size: clamp(42px, 4.7vw, 82px);
+  font-size: clamp(36px, 4vw, 68px);
   letter-spacing: .015em;
   line-height: 1.08;
 }

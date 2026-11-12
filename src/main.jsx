@@ -2,18 +2,19 @@ import { StrictMode, useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import './styles.css'
 import './hero-refinement.css'
+import './hero-title-refinement.css'
 import './navigation-sections.css'
 import './profile-section.css'
 import './profile-type-refinement.css'
 import './projects-gallery.css'
 import './motion-section.css'
-import './ai-gallery.css'
+import './motion-category.css'
 import './grainient-fallback.css'
 import './portfolio-motion.css'
+import './section-title-refinement.css'
 import { ProfileSection } from './profile-section.jsx'
 import { ProjectsGallery } from './projects-gallery.jsx'
 import { MotionSection } from './motion-section.jsx'
-import { AiGallery } from './ai-gallery.jsx'
 
 const projects = [
   { number: '01', title: 'DREAME', tag: '品牌视觉 / 三维渲染', type: 'blue' },
@@ -84,7 +85,7 @@ function App() {
       <div className="grain" />
       <header className="nav container">
         <a className="mark" href="#top">JX<span>.</span>P</a>
-        <nav><a href="#profile">01 / 个人简介</a><a href="#projects">02 / 项目作品</a><a href="#motion-gallery">03 / 动态作品</a><a href="#ai-gallery">04 / AI辅助设计</a></nav>
+        <nav><a href="#profile">01 / 个人简介</a><a href="#projects">02 / 项目作品</a><a href="#motion-gallery">03 / 动态作品</a></nav>
         <a className="contact-link" href="#contact">CONTACT <i>↗</i></a>
       </header>
       <div className="hero-content container">
@@ -121,12 +122,6 @@ function App() {
 
     <section className="showcase-section section" id="motion">
       <div className="container"><div className="section-label"><span>03</span> MOTION WORK</div><div className="showcase-stage motion-stage"><div><small>MOTION REEL / PLACEHOLDER</small><h2>动态作品</h2><p>动态作品素材待补充</p></div><b>PLAY&nbsp; ↗</b></div></div>
-    </section>
-
-    <AiGallery />
-
-    <section className="showcase-section section" id="ai">
-      <div className="container"><div className="section-label"><span>04</span> AI ASSISTED DESIGN</div><div className="showcase-stage ai-stage"><div><small>AI VISUAL EXPLORATION / PLACEHOLDER</small><h2>AI辅助设计</h2><p>AI 创意效果素材待补充</p></div><b>EXPLORE&nbsp; ↗</b></div></div>
     </section>
 
     <section className="expertise section container" id="skills">
