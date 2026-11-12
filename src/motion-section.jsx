@@ -55,7 +55,7 @@ function MotionVideo({ number, title, source, total }) {
 
 export function MotionSection() {
   return <section className="motion-gallery" id="motion-gallery" data-reveal><div className="container">
-    <header className="motion-heading"><p>MOTION STUDIES</p><h2>动态作品</h2><span>项目作品与个人作品</span></header>
+    <header className="motion-heading"><h2>动态作品</h2><p>MOTION STUDIES</p></header>
     <section className="motion-category"><header><p>01 / PROJECT WORKS</p><h3>项目作品</h3></header><div className="motion-list">{projectWorks.map(([number, title, source]) => <MotionVideo key={source} number={number} title={title} source={source} total={projectWorks.length} />)}</div></section>
     <section className="motion-category"><header><p>02 / PERSONAL WORKS</p><h3>个人作品</h3></header><div className="motion-list">{personalWorks.map(([number, title, source]) => <MotionVideo key={source} number={number} title={title} source={source} total={personalWorks.length} />)}</div></section>
   </div></section>

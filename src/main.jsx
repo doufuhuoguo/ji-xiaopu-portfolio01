@@ -12,6 +12,7 @@ import './motion-category.css'
 import './grainient-fallback.css'
 import './portfolio-motion.css'
 import './section-title-refinement.css'
+import './version-two.css'
 import { ProfileSection } from './profile-section.jsx'
 import { ProjectsGallery } from './projects-gallery.jsx'
 import { MotionSection } from './motion-section.jsx'
@@ -84,7 +85,9 @@ function App() {
       <div className="hero-video" aria-hidden="true"><span className="horizon" /><span className="trail trail-a" /><span className="trail trail-b" /><span className="trail trail-c" /><span className="reflection" /></div>
       <div className="grain" />
       <header className="nav container">
-        <a className="mark" href="#top">JX<span>.</span>P</a>
+        <a className="mark" href="#top" aria-label="ji xiaopu">
+          <span aria-hidden="true">XP</span><b>ji xiaopu</b>
+        </a>
         <nav><a href="#profile">01 / 个人简介</a><a href="#projects">02 / 项目作品</a><a href="#motion-gallery">03 / 动态作品</a></nav>
         <a className="contact-link" href="#contact">CONTACT <i>↗</i></a>
       </header>
@@ -92,7 +95,7 @@ function App() {
         <p className="eyebrow">JI XIAOPU / SELECTED PORTFOLIO</p>
         <h1><span>THREE DIMENSIONS</span><strong>PORTFOLIO<i>.</i></strong></h1>
         <p className="hero-chinese">冀 小 璞 ／ 三 维 渲 染 设 计 师</p>
-        <div className="hero-bottom"><div className="hero-services"><span>三维制作</span><span>商业视觉</span><span>动态设计</span><span>AI 辅助设计</span></div><a href="#about" className="scroll">EXPLORE <b>↓</b></a></div>
+        <div className="hero-bottom"><div className="hero-services"><span>三维制作</span><span>商业视觉</span><span>动态设计</span><span>AI 辅助设计</span></div><a href="#profile" className="scroll">开始查看 <b>↓</b></a><p className="hero-statement"><span>DESIGN</span> IS NOT DECORATION</p></div>
       </div>
       <p className="side-label">CRAFTING VISUAL DIMENSIONS</p>
     </section>
